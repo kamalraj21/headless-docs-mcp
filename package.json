@@ -1,0 +1,15 @@
+{
+  "name": "headless-docs-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Docs as Markdown in Git, one-click published as a static site, and served to AI agents over the Model Context Protocol.",
+  "bin": { "headless-docs-mcp": "src/server.mjs" },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
